@@ -1,0 +1,1 @@
+### GetCryptoPayments by EXMR MONERO ℠ [Stay Updated](http://getcryptopayments.net)
