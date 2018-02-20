@@ -1,4 +1,4 @@
-## Some facts about GETCRYPTOPAYMENTS.NET by EXMR MONERO ℠
+### Some facts about GETCRYPTOPAYMENTS.NET by EXMR MONERO ℠
 Accept payment online easy with " GetCryptoPayments.net by EXMR MONERO ℠ "<br>
 ➥Accept major cryptocurrencies: Mobile Point of Sale app accepts various cryptocurrencies, which eliminates the need to maintain multi points of sale apps and wallets.<br>
 ➥Instant Confirmations Online and In-Store: Instant transaction confirmation, within hundreds of milliseconds to a few seconds, which enables normal in-store and online checkout process.<br>
